@@ -2,6 +2,6 @@ packages:
   - components/*
   - components/react/*
 
-onlyBuiltDependencies:
-  - esbuild
-  - "@parcel/watcher"
+allowBuilds:
+  "@parcel/watcher": true
+  esbuild: true

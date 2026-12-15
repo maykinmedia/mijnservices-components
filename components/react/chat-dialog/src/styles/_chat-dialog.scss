@@ -4,28 +4,29 @@
   background-color: var(--mijn-chat-dialog-background-color);
   border-color: var(--mijn-chat-dialog-border-color);
   border-radius: var(--mijn-chat-dialog-border-radius);
-  border-style: var(--mijn-chat-dialog-border-style);
+  border-style: solid;
   border-width: var(--mijn-chat-dialog-border-width);
   color: var(--mijn-chat-dialog-color);
   display: flex;
   flex-direction: column;
+  font-family: var(--mijn-chat-dialog-font-family);
+  font-size: var(--mijn-chat-dialog-font-size);
+  line-height: var(--mijn-chat-dialog-line-height);
   overflow: hidden;
 
   &__header {
     align-items: center;
     background-color: var(--mijn-chat-dialog-header-background-color);
-    border-block-end-color: var(--mijn-chat-dialog-header-border-color);
-    border-block-end-style: var(--mijn-chat-dialog-header-border-style);
-    border-block-end-width: var(--mijn-chat-dialog-header-border-width);
+    border-block-end-color: var(--mijn-chat-dialog-border-color);
+    border-block-end-style: solid;
+    border-block-end-width: var(--mijn-chat-dialog-border-width);
     column-gap: var(--mijn-chat-dialog-header-column-gap);
     display: flex;
     flex-shrink: 0;
     flex-wrap: wrap;
     justify-content: space-between;
-    padding-block-end: var(--mijn-chat-dialog-header-padding-block-end);
-    padding-block-start: var(--mijn-chat-dialog-header-padding-block-start);
-    padding-inline-end: var(--mijn-chat-dialog-header-padding-inline-end);
-    padding-inline-start: var(--mijn-chat-dialog-header-padding-inline-start);
+    padding-block: var(--mijn-chat-dialog-header-padding-block);
+    padding-inline: var(--mijn-chat-dialog-header-padding-inline);
     row-gap: var(--mijn-chat-dialog-header-row-gap);
 
     // Mobile: stacked
@@ -56,10 +57,8 @@
     max-block-size: var(--mijn-chat-dialog-body-max-block-size);
     min-block-size: 0;
     overflow-y: auto;
-    padding-block-end: var(--mijn-chat-dialog-body-padding-block-end);
-    padding-block-start: var(--mijn-chat-dialog-body-padding-block-start);
-    padding-inline-end: var(--mijn-chat-dialog-body-padding-inline-end);
-    padding-inline-start: var(--mijn-chat-dialog-body-padding-inline-start);
+    padding-block: var(--mijn-chat-dialog-body-padding-block);
+    padding-inline: var(--mijn-chat-dialog-body-padding-inline);
 
     &:focus-visible {
       outline-color: var(--mijn-chat-dialog-focus-outline-color);
@@ -96,13 +95,12 @@
     gap: var(--mijn-chat-dialog-divider-gap);
     margin-block-end: var(--mijn-chat-dialog-divider-margin-block-end);
     margin-block-start: var(--mijn-chat-dialog-divider-margin-block-start);
-    margin-inline-end: var(--mijn-chat-dialog-divider-margin-inline-end);
-    margin-inline-start: var(--mijn-chat-dialog-divider-margin-inline-start);
+    margin-inline: var(--mijn-chat-dialog-divider-margin-inline);
 
     &::before,
     &::after {
       border-block-start-color: var(--mijn-chat-dialog-divider-border-color);
-      border-block-start-style: var(--mijn-chat-dialog-divider-border-style);
+      border-block-start-style: solid;
       border-block-start-width: var(--mijn-chat-dialog-divider-border-width);
       content: "";
       flex: 1 1 auto;
@@ -113,25 +111,18 @@
     background-color: var(--mijn-chat-dialog-divider-label-background-color);
     border-radius: var(--mijn-chat-dialog-divider-label-border-radius);
     color: var(--mijn-chat-dialog-divider-label-color);
-    font-family: var(--mijn-chat-dialog-divider-label-font-family);
-    font-size: var(--mijn-chat-dialog-divider-label-font-size);
     font-weight: var(--mijn-chat-dialog-divider-label-font-weight);
-    line-height: var(--mijn-chat-dialog-divider-label-line-height);
-    padding-block-end: var(--mijn-chat-dialog-divider-label-padding-block-end);
-    padding-block-start: var(--mijn-chat-dialog-divider-label-padding-block-start);
-    padding-inline-end: var(--mijn-chat-dialog-divider-label-padding-inline-end);
-    padding-inline-start: var(--mijn-chat-dialog-divider-label-padding-inline-start);
+    padding-block: var(--mijn-chat-dialog-divider-label-padding-block);
+    padding-inline: var(--mijn-chat-dialog-divider-label-padding-inline);
     white-space: nowrap;
   }
 
   &__form {
-    border-block-start-color: var(--mijn-chat-dialog-form-border-color);
-    border-block-start-style: var(--mijn-chat-dialog-form-border-style);
-    border-block-start-width: var(--mijn-chat-dialog-form-border-width);
+    border-block-start-color: var(--mijn-chat-dialog-border-color);
+    border-block-start-style: solid;
+    border-block-start-width: var(--mijn-chat-dialog-border-width);
     flex-shrink: 0;
-    padding-block-end: var(--mijn-chat-dialog-form-padding-block-end);
-    padding-block-start: var(--mijn-chat-dialog-form-padding-block-start);
-    padding-inline-end: var(--mijn-chat-dialog-form-padding-inline-end);
-    padding-inline-start: var(--mijn-chat-dialog-form-padding-inline-start);
+    padding-block: var(--mijn-chat-dialog-form-padding-block);
+    padding-inline: var(--mijn-chat-dialog-form-padding-inline);
   }
 }
