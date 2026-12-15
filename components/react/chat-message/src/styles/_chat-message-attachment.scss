@@ -6,13 +6,11 @@
   border-radius: var(--mijn-chat-message-attachment-border-radius);
   color: var(--mijn-chat-message-attachment-color);
   display: inline-flex;
-  font-family: var(--mijn-chat-message-attachment-font-family);
   font-size: var(--mijn-chat-message-attachment-font-size);
   gap: var(--mijn-chat-message-attachment-gap);
   line-height: var(--mijn-chat-message-attachment-line-height);
   max-inline-size: 100%;
-  padding-block-end: var(--mijn-chat-message-attachment-padding-block-end);
-  padding-block-start: var(--mijn-chat-message-attachment-padding-block-start);
+  padding-block: var(--mijn-chat-message-attachment-padding-block);
   padding-inline-end: var(--mijn-chat-message-attachment-padding-inline-end);
   padding-inline-start: var(--mijn-chat-message-attachment-padding-inline-start);
 
