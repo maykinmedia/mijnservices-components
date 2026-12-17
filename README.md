@@ -6,13 +6,13 @@ Work in Progress: experimental MijnServices components based on the NL Design Sy
 
 ### Packages
 
-| Package                                                                                        | Version                                                                                                                               | Type          | Storybook                                                                                                 |
-| ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------- | --------------------------------------------------------------------------------------------------------- |
-| [`@mijnservices/plan-card`](https://www.npmjs.com/package/@mijnservices/plan-card)             | [![npm](https://img.shields.io/npm/v/@mijnservices/plan-card.svg)](https://www.npmjs.com/package/@mijnservices/plan-card)             | Web Component | [Docs](https://maykinmedia.github.io/mijnservices-components/?path=/docs/components-plancard--docs)       |
-| [`@mijnservices/section-wrapper`](https://www.npmjs.com/package/@mijnservices/section-wrapper) | [![npm](https://img.shields.io/npm/v/@mijnservices/section-wrapper.svg)](https://www.npmjs.com/package/@mijnservices/section-wrapper) | Web Component | [Docs](https://maykinmedia.github.io/mijnservices-components/?path=/docs/components-sectionwrapper--docs) |
-| [`@mijnservices/card-as-link`](https://www.npmjs.com/package/@mijnservices/card-as-link)       | [![npm](https://img.shields.io/npm/v/@mijnservices/card-as-link.svg)](https://www.npmjs.com/package/@mijnservices/card-as-link)       | React         | [Docs](https://maykinmedia.github.io/mijnservices-components/react/?path=/docs/react-cardaslink--docs)    |
-| [`@mijnservices/chat-dialog`](https://www.npmjs.com/package/@mijnservices/chat-dialog)         | [![npm](https://img.shields.io/npm/v/@mijnservices/chat-dialog.svg)](https://www.npmjs.com/package/@mijnservices/chat-dialog)         | React         | [Docs](https://maykinmedia.github.io/mijnservices-components/react/?path=/docs/react-chatdialog--docs)    |
-| [`@mijnservices/chat-message`](https://www.npmjs.com/package/@mijnservices/chat-message)       | [![npm](https://img.shields.io/npm/v/@mijnservices/chat-message.svg)](https://www.npmjs.com/package/@mijnservices/chat-message)       | React         | [Docs](https://maykinmedia.github.io/mijnservices-components/react/?path=/docs/react-chatmessage--docs)   |
+| Package                                                                                  | Version                                                                                                                         | Type          | Storybook                                                                                                 |
+| ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------- | --------------------------------------------------------------------------------------------------------- |
+| [`@mijnservices/plan-card`](https://www.npmjs.com/package/@mijnservices/plan-card)       | [![npm](https://img.shields.io/npm/v/@mijnservices/plan-card.svg)](https://www.npmjs.com/package/@mijnservices/plan-card)       | Web Component | [Docs](https://maykinmedia.github.io/mijnservices-components/?path=/docs/components-plancard--docs)       |
+| [`@mijnservices/task-wrapper`](https://www.npmjs.com/package/@mijnservices/task-wrapper) | [![npm](https://img.shields.io/npm/v/@mijnservices/task-wrapper.svg)](https://www.npmjs.com/package/@mijnservices/task-wrapper) | Web Component | [Docs](https://maykinmedia.github.io/mijnservices-components/?path=/docs/components-sectionwrapper--docs) |
+| [`@mijnservices/card-as-link`](https://www.npmjs.com/package/@mijnservices/card-as-link) | [![npm](https://img.shields.io/npm/v/@mijnservices/card-as-link.svg)](https://www.npmjs.com/package/@mijnservices/card-as-link) | React         | [Docs](https://maykinmedia.github.io/mijnservices-components/react/?path=/docs/react-cardaslink--docs)    |
+| [`@mijnservices/chat-dialog`](https://www.npmjs.com/package/@mijnservices/chat-dialog)   | [![npm](https://img.shields.io/npm/v/@mijnservices/chat-dialog.svg)](https://www.npmjs.com/package/@mijnservices/chat-dialog)   | React         | [Docs](https://maykinmedia.github.io/mijnservices-components/react/?path=/docs/react-chatdialog--docs)    |
+| [`@mijnservices/chat-message`](https://www.npmjs.com/package/@mijnservices/chat-message) | [![npm](https://img.shields.io/npm/v/@mijnservices/chat-message.svg)](https://www.npmjs.com/package/@mijnservices/chat-message) | React         | [Docs](https://maykinmedia.github.io/mijnservices-components/react/?path=/docs/react-chatmessage--docs)   |
 
 ```bash
 pnpm install
@@ -59,7 +59,7 @@ pnpm storybook:react
 Each component is published individually to npm. See each package's own README for full usage:
 
 - [`@mijnservices/plan-card`](./components/plan-card/README.md) - [npm](https://www.npmjs.com/package/@mijnservices/plan-card)
-- [`@mijnservices/section-wrapper`](./components/section-wrapper/README.md) - [npm](https://www.npmjs.com/package/@mijnservices/section-wrapper)
+- [`@mijnservices/task-wrapper`](components/task-wrapper/README.md) - [npm](https://www.npmjs.com/package/@mijnservices/task-wrapper)
 
 All components follow the same three consumption patterns: as a web component, as a React wrapper, or as CSS-only classes for your own markup.
 
@@ -115,7 +115,7 @@ Tokens follow the pattern `--mijnservices-{component}-{property}`, for example:
 
 ```css
 --mijnservices-plan-card-background-color
---mijnservices-section-wrapper-heading-font-size
+--mijnservices-task-wrapper-heading-font-size
 --mijnservices-card-as-link-decoration-folder-hover-background-color
 ```
 

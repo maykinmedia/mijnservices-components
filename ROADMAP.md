@@ -63,7 +63,7 @@ Gedaan:
 
 ## Background
 
-Until now, the `mijnservices-components` monorepo only contained Lit web components (`plan-card`, `section-wrapper`). The goal was to add a native React component alongside them: a rebuild of the Den Haag `CaseCard`, improved with an `eyebrow` paragraph and the option to render the title as either a semantic heading or a plain paragraph (`headingLevel`).
+Until now, the `mijnservices-components` monorepo only contained Lit web components (`plan-card`, `task-wrapper`). The goal was to add a native React component alongside them: a rebuild of the Den Haag `CaseCard`, improved with an `eyebrow` paragraph and the option to render the title as either a semantic heading or a plain paragraph (`headingLevel`).
 
 ## What was done
 

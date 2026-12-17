@@ -2,6 +2,9 @@ packages:
   - components/*
   - components/react/*
 
+allowBuilds:
+  esbuild: set this to true or false
+
 onlyBuiltDependencies:
   - esbuild
   - "@parcel/watcher"

@@ -1,6 +1,7 @@
 {
   "name": "@mijnservices/plan-card",
   "version": "0.2.0",
+  "private": true,
   "description": "Card component for plans in MijnServices, built on NL Design System architecture",
   "license": "EUPL-1.2",
   "repository": {
